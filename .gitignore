@@ -1,0 +1,81 @@
+# Local agent/session state
+.codex
+.agents/
+
+# Model weights and downloaded model caches
+models/**/*.gguf
+models/**/*.bin
+models/**/*.safetensors
+models/**/*.pt
+models/**/*.pth
+models/**/*.onnx
+models/.cache/
+*.gguf
+*.safetensors
+
+# llama.cpp build outputs and local nested clone metadata
+llama.cpp/build/
+llama.cpp/build-*/
+llama.cpp/.git/
+llama.cpp/-p
+
+# Runtime logs and experiment outputs
+*.log
+*.out
+*.err
+experiments/**/server.log
+experiments/**/cold_run.log
+experiments/**/outputs/
+experiments/**/results/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+.venv/
+venv/
+env/
+llama.cpp/gguf-py/.venv/
+
+# C/C++ and CMake
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+compile_commands.json
+CTestTestfile.cmake
+DartConfiguration.tcl
+Testing/
+*.o
+*.obj
+*.a
+*.so
+*.so.*
+*.dylib
+*.dll
+*.exe
+
+# Ninja / Make build metadata
+.ninja_deps
+.ninja_log
+build.ninja
+Makefile.user
+
+# Editor and OS files
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+.idea/
+.vscode/
+
+# Environment files
+.env
+.env.*
+!.env.example
+llama.cpp/
